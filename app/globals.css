@@ -24,3 +24,414 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+@keyframes progress {
+  from {
+    width: 0%;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes loading {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(0%);
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+
+  80% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.animate-fadeOut {
+  animation: fadeOut 7s ease forwards;
+}
+
+/* TOON */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Splash disappears */
+@keyframes fadeOut {
+  0%,
+  90% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.animate-fadeOut {
+  animation: fadeOut 5s forwards;
+}
+
+/* TOON */
+
+@keyframes toonReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-toonReveal {
+  animation: toonReveal 1s ease forwards;
+}
+
+/* SAGA */
+
+@keyframes sagaReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    text-shadow:
+      0 0 15px #dc2626,
+      0 0 35px #dc2626,
+      0 0 60px #dc2626;
+  }
+}
+
+.animate-sagaReveal {
+  animation: sagaReveal 2s ease forwards;
+}
+
+/* Tagline */
+
+@keyframes taglineReveal {
+  0%,
+  60% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-taglineReveal {
+  animation: taglineReveal 3s ease forwards;
+}
+
+/* Glow */
+
+@keyframes glowPulse {
+  0%,
+  100% {
+    transform: scale(0.9);
+    opacity: .18;
+  }
+
+  50% {
+    transform: scale(1.08);
+    opacity: .35;
+  }
+}
+
+.animate-glowPulse {
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+/* Light Sweep */
+
+@keyframes lightSweep {
+  from {
+    transform: translateX(-170vw) rotate(-12deg);
+  }
+
+  to {
+    transform: translateX(170vw) rotate(-12deg);
+  }
+}
+
+.animate-lightSweep {
+  animation: lightSweep 2.8s ease-in-out 1;
+}
+
+@keyframes logoIntro {
+  0% {
+    opacity: 0;
+    transform: scale(.6) rotate(-6deg);
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1.06) rotate(2deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+.animate-logo{
+  animation:logoIntro 1.6s ease forwards;
+}
+
+@keyframes tagline {
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.animate-tagline{
+  opacity:0;
+  animation:tagline 1s ease forwards;
+  animation-delay:1.2s;
+}
+
+@keyframes glowPulse{
+  0%,100%{
+    transform:scale(.9);
+    opacity:.2;
+  }
+
+  50%{
+    transform:scale(1.05);
+    opacity:.4;
+  }
+}
+
+.animate-pulse{
+  animation:glowPulse 3s ease-in-out infinite;
+}
+
+/* ========================= */
+/* TOONSAGA SPLASH */
+/* ========================= */
+
+.splash-screen{
+    animation:splashFade 5s forwards;
+}
+
+@keyframes splashFade{
+
+    0%,85%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+        visibility:hidden;
+    }
+
+}
+
+.glow{
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:420px;
+    height:420px;
+    transform:translate(-50%,-50%);
+    border-radius:999px;
+    background:rgba(220,38,38,.18);
+    filter:blur(120px);
+    animation:glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse{
+
+    0%,100%{
+        transform:translate(-50%,-50%) scale(.9);
+        opacity:.18;
+    }
+
+    50%{
+        transform:translate(-50%,-50%) scale(1.1);
+        opacity:.35;
+    }
+
+}
+
+.logo{
+
+    width:420px;
+
+    animation:logoReveal 1.8s ease forwards;
+
+    z-index:10;
+
+}
+
+@keyframes logoReveal{
+
+    0%{
+        opacity:0;
+        transform:scale(.6) rotate(-8deg);
+        filter:blur(8px);
+    }
+
+    60%{
+        opacity:1;
+        transform:scale(1.06) rotate(2deg);
+        filter:blur(0);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1) rotate(0);
+    }
+
+}
+
+.tagline{
+
+    position:absolute;
+
+    bottom:70px;
+
+    color:#cfcfcf;
+
+    letter-spacing:.45em;
+
+    font-size:.8rem;
+
+    opacity:0;
+
+    animation:taglineReveal 1s ease forwards;
+
+    animation-delay:1.4s;
+
+    z-index:10;
+
+}
+
+@keyframes taglineReveal{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.particles{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+.particles span{
+
+    position:absolute;
+
+    bottom:-20px;
+
+    width:3px;
+
+    height:3px;
+
+    background:#ff3d3d;
+
+    border-radius:50%;
+
+    animation:particle 8s linear infinite;
+
+}
+
+.particles span:nth-child(odd){
+
+    background:#ff6a6a;
+
+}
+
+.particles span:nth-child(1){left:5%;animation-delay:0s;}
+.particles span:nth-child(2){left:10%;animation-delay:1s;}
+.particles span:nth-child(3){left:18%;animation-delay:2s;}
+.particles span:nth-child(4){left:25%;animation-delay:3s;}
+.particles span:nth-child(5){left:32%;animation-delay:4s;}
+.particles span:nth-child(6){left:40%;animation-delay:1.5s;}
+.particles span:nth-child(7){left:48%;animation-delay:2.5s;}
+.particles span:nth-child(8){left:55%;animation-delay:4.5s;}
+.particles span:nth-child(9){left:63%;animation-delay:.5s;}
+.particles span:nth-child(10){left:70%;animation-delay:3.5s;}
+.particles span:nth-child(11){left:76%;animation-delay:2.2s;}
+.particles span:nth-child(12){left:82%;animation-delay:5s;}
+.particles span:nth-child(13){left:88%;animation-delay:1.2s;}
+.particles span:nth-child(14){left:94%;animation-delay:2.7s;}
+.particles span:nth-child(15){left:14%;animation-delay:6s;}
+.particles span:nth-child(16){left:22%;animation-delay:5.2s;}
+.particles span:nth-child(17){left:37%;animation-delay:4.8s;}
+.particles span:nth-child(18){left:45%;animation-delay:2.8s;}
+.particles span:nth-child(19){left:58%;animation-delay:6.2s;}
+.particles span:nth-child(20){left:66%;animation-delay:3.8s;}
+.particles span:nth-child(21){left:74%;animation-delay:1.8s;}
+.particles span:nth-child(22){left:81%;animation-delay:2.9s;}
+.particles span:nth-child(23){left:90%;animation-delay:4.2s;}
+.particles span:nth-child(24){left:97%;animation-delay:5.4s;}
+.particles span:nth-child(25){left:52%;animation-delay:6.6s;}
+
+@keyframes particle{
+
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+
+}

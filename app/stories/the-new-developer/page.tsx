@@ -1,0 +1,73 @@
+import { getStory } from "@/lib/getStory";
+
+import StoryHero from "@/components/story/StoryHero";
+import StoryOverview from "@/components/story/StoryOverview";
+import StoryCharacters from "@/components/story/StoryCharacters";
+import StoryGallery from "@/components/story/StoryGallery";
+import StoryWallpapers from "@/components/story/StoryWallpapers";
+import MoreStories from "@/components/story/MoreStories";
+
+export default function Page() {
+  const story = getStory("the-new-developer");
+
+  if (!story) return null;
+
+  return (
+    <>
+      <StoryHero
+  title={story.heroTitle}
+  subtitle={story.subtitle}
+  banner={story.banner}
+  genre={story.genre}
+  status={story.status}
+  instagramProfile={story.instagramProfile}
+  episodeOne={story.episodeOne}
+/>
+
+      <StoryOverview
+        title={story.title}
+        overview={story.overview}
+        genre={story.genre}
+        universe={story.universe}
+        status={story.status}
+      />
+
+      <StoryCharacters
+        characters={[
+  {
+    name: "Ram",
+    role: "Developer",
+    image: "/images/cast/ram.png",
+  },
+  {
+    name: "Sarika",
+    role: "Developer",
+    image: "/images/cast/sarika.png",
+  },
+]}
+      />
+
+      <StoryGallery
+        images={[
+          story.banner,
+          "/images/backgrounds/newdev2.png",
+
+          "/images/backgrounds/newdev1.png",
+        ]}
+      />
+
+      <StoryWallpapers
+        wallpapers={[
+          {
+            title: story.title,
+            image: story.poster,
+          },
+        ]}
+      />
+
+      <MoreStories
+        stories={[]}
+      />
+    </>
+  );
+}
