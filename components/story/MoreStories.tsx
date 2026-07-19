@@ -33,7 +33,6 @@ export default function MoreStories({
           {stories.map((story) => (
             <StoryCard
               key={story.title}
-              title={story.title}
               subtitle={story.subtitle}
               image={story.image}
               href={story.href}

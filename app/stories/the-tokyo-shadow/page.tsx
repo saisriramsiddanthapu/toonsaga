@@ -25,7 +25,6 @@ export default function Page() {
 />
 
       <StoryOverview
-        title={story.title}
         overview={story.overview}
         genre={story.genre}
         universe={story.universe}

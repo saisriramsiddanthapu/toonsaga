@@ -46,7 +46,6 @@ export default function FeaturedStories() {
           {stories.map((story) => (
             <StoryCard
               key={story.slug}
-              title={story.title}
               subtitle={story.subtitle}
               image={story.poster}
               href={`/stories/${story.slug}`}

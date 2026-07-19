@@ -24,7 +24,6 @@ export default function StoryPage({ params }: Props) {
     <main className="min-h-screen bg-black pt-20 text-white">
 
       <StoryHero
-  title={story.title}
   subtitle={story.description}
   banner={story.banner}
   genre={story.genre}

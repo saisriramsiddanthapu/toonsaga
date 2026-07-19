@@ -25,12 +25,11 @@ export default function Page() {
 />
 
       <StoryOverview
-        title={story.title}
-        overview={story.overview}
-        genre={story.genre}
-        universe={story.universe}
-        status={story.status}
-      />
+  overview={story.overview}
+  genre={story.genre}
+  universe={story.universe}
+  status={story.status}
+/>
 
       <StoryCharacters
         characters={[
