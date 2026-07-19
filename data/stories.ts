@@ -1,4 +1,21 @@
-export const stories = [
+export interface Story {
+  slug: string;
+  title: string;
+  heroTitle: string;
+  subtitle: string;
+  banner: string;
+  poster: string;
+  description: string;
+  overview: string;
+  genre: string;
+  universe: string;
+  status: "Released" | "Coming Soon";
+  instagramProfile: string;
+  episodeOne: string;
+}
+
+export const stories: Story[] = [
+
   {
     slug: "the-new-developer",
 

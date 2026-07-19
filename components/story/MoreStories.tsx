@@ -1,49 +1,25 @@
 import StoryCard from "@/components/ui/StoryCard";
+import { stories } from "@/data/stories";
 
-type Story = {
-  title: string;
-  subtitle: string;
-  image: string;
-  href: string;
-  comingSoon?: boolean;
-};
-
-type MoreStoriesProps = {
-  stories: Story[];
-};
-
-export default function MoreStories({
-  stories,
-}: MoreStoriesProps) {
+export default function MoreStories() {
   return (
-    <section className="bg-black py-32 text-white">
+    <section className="mx-auto max-w-7xl px-6 py-24">
+      <h2 className="mb-12 text-4xl font-black text-white">
+        More Stories
+      </h2>
 
-      <div className="mx-auto max-w-7xl px-6">
-
-        <p className="text-sm uppercase tracking-[8px] text-red-500">
-          Continue Watching
-        </p>
-
-        <h2 className="mt-5 text-5xl font-black">
-          More Stories
-        </h2>
-
-        <div className="mt-16 grid gap-10 md:grid-cols-2 xl:grid-cols-4">
-
-          {stories.map((story) => (
-            <StoryCard
-              key={story.title}
-              subtitle={story.subtitle}
-              image={story.image}
-              href={story.href}
-              comingSoon={story.comingSoon}
-            />
-          ))}
-
-        </div>
-
+      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        {stories.map((story) => (
+          <StoryCard
+            key={story.slug}
+            title={story.title}
+            subtitle={story.subtitle}
+            image={story.poster}
+            href={`/stories/${story.slug}`}
+            comingSoon={story.status === "Coming Soon"}
+          />
+        ))}
       </div>
-
     </section>
   );
 }

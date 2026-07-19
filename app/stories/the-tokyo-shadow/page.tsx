@@ -58,7 +58,7 @@ export default function Page() {
         ]}
       />
 
-      <MoreStories stories={[]} />
+      <MoreStories />
     </>
   );
 }
