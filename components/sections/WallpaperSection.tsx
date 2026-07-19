@@ -11,14 +11,14 @@ const wallpapers = [
   },
   {
     title: "The New Couple",
-    image: "/images/banners/the-new-couple.png",
+    image: "/images/stories/the-new-couple.png",
     price: "₹49",
     resolution: "4K UHD",
     buyLink: "/checkout/the-new-couple",
   },
   {
     title: "Anvaya",
-    image: "/images/banners/anvaya.png",
+    image: "/images/stories/anvaya.png",
     price: "₹49",
     resolution: "4K UHD",
     buyLink: "#",
