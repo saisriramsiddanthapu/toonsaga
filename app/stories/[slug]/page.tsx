@@ -24,13 +24,14 @@ export default function StoryPage({ params }: Props) {
     <main className="min-h-screen bg-black pt-20 text-white">
 
       <StoryHero
-  subtitle={story.description}
-  banner={story.banner}
-  genre={story.genre}
-  status={story.status}
-  instagramProfile={story.instagramProfile}
-  episodeOne={story.episodeOne}
-/>
+        title={story.title}
+        subtitle={story.description}
+        banner={story.banner}
+        genre={story.genre}
+        status={story.status}
+        instagramProfile={story.instagramProfile}
+        episodeOne={story.episodeOne}
+      />
 
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-20 lg:grid-cols-3">
 
