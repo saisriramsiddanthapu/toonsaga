@@ -44,14 +44,15 @@ export default function FeaturedStories() {
         <div className="grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
 
           {stories.map((story) => (
-            <StoryCard
-              key={story.slug}
-              subtitle={story.subtitle}
-              image={story.poster}
-              href={`/stories/${story.slug}`}
-              comingSoon={story.status === "Coming Soon"}
-            />
-          ))}
+  <StoryCard
+    key={story.slug}
+    title={story.title}
+    subtitle={story.subtitle}
+    image={story.poster}
+    href={`/stories/${story.slug}`}
+    comingSoon={story.status === "Coming Soon"}
+  />
+))}
 
         </div>
 
